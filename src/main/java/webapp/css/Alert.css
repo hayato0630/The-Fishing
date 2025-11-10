@@ -1,0 +1,46 @@
+@charset "UTF-8";
+
+#popup {
+	display: none;
+	position: fixed;
+	top: 30%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	background-color: red;
+	color: white;
+	border: 1px solid #888;
+	z-index: 1000;
+	box-shadow: 0px 0px 10px gray;
+	padding: 20px;
+}
+
+#overlay {
+	display: none;
+	position: fixed;
+	top: 0; left: 0; right: 0; bottom: 0;
+	background-color: rgba(0,0,0,0.5);
+	z-index: 999;
+}
+
+#popup .popup-title {
+	font-size: 32px;
+}
+
+#popup .popup-message {
+	font-size: 20px;
+}
+
+#popup .button-container {
+	display: flex;
+	justify-content: flex-end;
+	gap: 10px;
+}
+
+#popup .popup-button open, 
+#popup .popup-button cancel{
+	width: 140px;      
+	height: 40px;      
+	font-size: 16px;   
+	cursor: pointer;   
+	border-radius: 5px;
+}
